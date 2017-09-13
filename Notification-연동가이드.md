@@ -1,5 +1,21 @@
 checkhall notification 연동 가이드. 
 
+firebase console 설정
+
+https://console.firebase.google.com/
+
+프로젝트 추가. 프로젝트 이름 : checkhall 국가 : 대한민국
+
+Android 앱에 firebase 추가. 
+패키지이름 : com.checkhall 
+앱 닉네임 : checkhall
+
+구성요소 파일 다운로드 및 android 프로젝트에 추가.
+
+*Push 발송
+
+메뉴얼 :https://firebase.google.com/docs/cloud-messaging/send-message?hl=ko#http_post_request
+
 url : https://fcm.googleapis.com/fcm/send
 header :
   Content-Type = application/json
