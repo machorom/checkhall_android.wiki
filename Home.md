@@ -1,1 +1,3 @@
-Welcome to the checkhall_android wiki!
+
+* 배포 가이드 
+keystore password : 20170913checkhall
